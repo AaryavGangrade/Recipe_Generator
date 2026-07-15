@@ -56,7 +56,7 @@ export default function Main() {
             {isLoading && (
                 <div className="loading-container">
                     <div className="spinner"></div>
-                    <p>Chef Claude is writing down a recipe...</p>
+                    <p>Chef is writing down a recipe...</p>
                 </div>
             )}
 
